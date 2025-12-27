@@ -1,5 +1,4 @@
 import Navbar from '@/components/Navbar'
-import HeroSignup from '@/components/HeroSignup'
 import InstagramReels from '@/components/InstagramReels'
 
 export default function Home() {
@@ -46,10 +45,9 @@ export default function Home() {
     <main>
       <Navbar />
       
-      {/* Hero Section with Signup */}
+      {/* Hero Section */}
       <section id="home" className="hero">
         <div className="hero-content">
-          <HeroSignup />
         </div>
       </section>
 
